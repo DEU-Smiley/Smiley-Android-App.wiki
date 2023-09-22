@@ -1,13 +1,13 @@
-<img width=10%; src="https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/07e7ee60-db95-460c-bf47-efbf52713a57"/>
-
 <div align="center">
     <div display="inline">
           <h1>Smiley</h1>
     </div>
 
     스마트 교정 유지 장치 & 교정 관리 앱
-</div>
 
+    스마일리는 교정 장치 착용 감지 및 시간 관리부터 교정에 필요한 정보들까지 모두 제공합니다.
+    사용자가 교정에만 집중할 수 있게 앱에서 모든 것을 제공하는 것을 목표로 하고 있습니다.
+</div>
 
 # Smiley 소개
 ![Cover](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/4c425f80-4baf-48c9-a31e-143355b62f1a)
