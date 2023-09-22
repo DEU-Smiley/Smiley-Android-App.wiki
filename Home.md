@@ -1,6 +1,6 @@
 <div align="center">
     <div display="inline">
-          <h1>&nbsp;&nbsp;Smiley</h1>
+          <h1>Smiley</h1>
           <img width=10%; src="https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/07e7ee60-db95-460c-bf47-efbf52713a57"/>
     </div>
     <p>스마트 교정 유지 장치 & 교정 관리 앱</p>
