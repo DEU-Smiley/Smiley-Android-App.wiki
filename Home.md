@@ -1,1 +1,7 @@
 # Smiley
+![Cover](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/4c425f80-4baf-48c9-a31e-143355b62f1a)
+![Frame 3](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/2a49503d-b78c-45f7-a73c-9461bc855df4)
+![Frame 4](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/2fbf6037-221f-4066-886a-ac3c761d118e)
+![Frame 5](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/58221db5-018f-4e02-a099-564c903ab57c)
+![Frame 6](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/a2d35b40-a7bf-4bc3-98f8-0382127768bc)
+![Frame 8186](https://github.com/DEU-Smiley/Smiley-Android-App/assets/63500239/62feac47-62b3-44d5-aa8f-6d20a57728c5)
